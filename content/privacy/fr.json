@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "27 novembre 2026",
-    "android": "27 novembre 2026"
+    "ios": "2 décembre 2026",
+    "android": "2 décembre 2026"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "Nidaa ne collecte, ne stocke et ne vend pas vos données personnelles.",
-            "Il n’y a ni compte, ni serveur à nous, ni publicité, ni outil d’analyse, ni suivi.",
+            {
+              "ios": "Il n’y a ni compte, ni serveur stockant des données d’utilisateur, ni publicité, ni outil d’analyse, ni suivi.",
+              "android": "Il n’y a ni compte, ni serveur à nous, ni publicité, ni outil d’analyse, ni suivi."
+            },
             "Les horaires de prière et la direction de la Qibla sont calculés sur votre appareil, et vos réglages y restent.",
             {
-              "ios": "Quelques fonctionnalités utilisent des services d’Apple, décrits ci-dessous.",
+              "ios": "Quelques fonctionnalités utilisent des services d’Apple et de Cloudflare, décrits ci-dessous.",
               "android": "Quelques fonctionnalités utilisent des services de Google, décrits ci-dessous."
             },
             "Les seules données que nous recevons sont les e-mails que vous choisissez de nous envoyer."
@@ -92,7 +95,10 @@
             "votre position ou les lieux que vous recherchez",
             "vos réglages de prière ou la façon dont vous utilisez l’application",
             "les images de l’appareil photo, vos photos, vos contacts ou le son du micro",
-            "les identifiants publicitaires, les identifiants de l’appareil ou votre adresse IP"
+            {
+              "ios": "les identifiants publicitaires, les identifiants de l’appareil ou votre adresse IP (Cloudflare voit votre adresse IP pour fournir les fichiers de voix d’adhan, décrits ci-dessous, et nous ne stockons rien)",
+              "android": "les identifiants publicitaires, les identifiants de l’appareil ou votre adresse IP"
+            }
           ]
         },
         "Comme nous ne détenons aucune donnée personnelle, nous ne la vendons ni ne la partageons jamais."
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "Services d’Apple",
+        "ios": "Services d’Apple et de Cloudflare",
         "android": "Services de Google"
       },
       "paragraphs": [
         {
-          "ios": "Quelques fonctionnalités nécessitent un service en ligne. Pour celles-ci, Nidaa envoie uniquement ce dont la fonctionnalité a besoin, directement à Apple, qui le traite conformément à sa [politique de confidentialité](https://www.apple.com/legal/privacy/). Ces informations ne nous sont jamais envoyées, et Nidaa ne les stocke pas.",
+          "ios": "Quelques fonctionnalités nécessitent un service en ligne. Pour les fonctionnalités ci-dessous, Nidaa envoie uniquement ce dont la fonctionnalité a besoin, directement à Apple, qui le traite conformément à sa [politique de confidentialité](https://www.apple.com/legal/privacy/). Ces informations ne nous sont jamais envoyées, et Nidaa ne les stocke pas.",
           "android": "Quelques fonctionnalités nécessitent un service en ligne. Pour celles-ci, Nidaa envoie uniquement ce dont la fonctionnalité a besoin, directement à Google, qui le traite conformément à ses [règles de confidentialité](https://policies.google.com/privacy). Ces informations ne nous sont jamais envoyées, et Nidaa ne les stocke pas."
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**Voix d’adhan** : lorsque vous ouvrez Nidaa, l’application consulte un catalogue statique hébergé sur Cloudflare (adhan.nidaaprayer.app) pour vérifier la présence de nouvelles voix d’adhan et télécharge celle que vous choisissez. Ces requêtes ne contiennent aucun identifiant de compte ni d’appareil. Cloudflare voit votre adresse IP pour fournir le fichier, conformément à la [déclaration de confidentialité de Cloudflare](https://www.cloudflare.com/privacypolicy/), et Nidaa ne stocke rien.",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "Conservation et sécurité des données",
       "paragraphs": [
         "Tout ce que Nidaa enregistre reste sur votre appareil jusqu’à ce que vous le modifiiez ou que vous supprimiez l’application. Nous conservons les e-mails d’assistance seulement le temps nécessaire pour vous aider, ou jusqu’à ce que vous nous demandiez de les supprimer.",
-        "Comme nous n’exploitons aucun serveur et ne détenons aucune donnée d’utilisateur, il n’existe aucune base de données vous concernant qui pourrait être piratée. Les requêtes envoyées à Apple ou à Google passent par des connexions chiffrées."
+        {
+          "ios": "Comme nous ne détenons aucune donnée d’utilisateur, il n’existe aucune base de données vous concernant qui pourrait être piratée. Les requêtes envoyées à Apple et à Cloudflare passent par des connexions chiffrées.",
+          "android": "Comme nous n’exploitons aucun serveur et ne détenons aucune donnée d’utilisateur, il n’existe aucune base de données vous concernant qui pourrait être piratée. Les requêtes envoyées à Google passent par des connexions chiffrées."
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "Vos choix",
       "paragraphs": [
         "Vous pouvez désactiver les autorisations dans les réglages de votre appareil, modifier votre lieu enregistré dans l’application, ou supprimer l’application pour effacer tout ce qu’elle a enregistré. Comme nous ne détenons aucune donnée vous concernant, il n’y a rien à nous demander ni à supprimer chez nous."
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "Ce site web",
+      "paragraphs": [
+        "Ce site n’utilise ni outil d’analyse, ni publicité, ni cookies. Il mémorise uniquement, dans votre navigateur, la langue que vous choisissez. Il est hébergé sur Cloudflare Workers, et Cloudflare peut traiter des informations techniques comme votre adresse IP pour l’afficher. Consultez la [déclaration de confidentialité de Cloudflare](https://www.cloudflare.com/privacypolicy/)."
       ]
     },
     {

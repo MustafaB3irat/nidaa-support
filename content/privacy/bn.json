@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "২৭ নভেম্বর ২০২৬",
-    "android": "২৭ নভেম্বর ২০২৬"
+    "ios": "২ ডিসেম্বর ২০২৬",
+    "android": "২ ডিসেম্বর ২০২৬"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "Nidaa আপনার ব্যক্তিগত তথ্য সংগ্রহ, সংরক্ষণ বা বিক্রি করে না।",
-            "কোনো অ্যাকাউন্ট নেই, আমাদের নিজস্ব কোনো সার্ভার নেই, এবং কোনো বিজ্ঞাপন, অ্যানালিটিক্স বা ট্র্যাকিং নেই।",
+            {
+              "ios": "কোনো অ্যাকাউন্ট নেই, ব্যবহারকারীর তথ্য সংরক্ষণকারী কোনো সার্ভার নেই, এবং কোনো বিজ্ঞাপন, অ্যানালিটিক্স বা ট্র্যাকিং নেই।",
+              "android": "কোনো অ্যাকাউন্ট নেই, আমাদের নিজস্ব কোনো সার্ভার নেই, এবং কোনো বিজ্ঞাপন, অ্যানালিটিক্স বা ট্র্যাকিং নেই।"
+            },
             "নামাজের সময় ও কিবলার দিক আপনার ডিভাইসেই হিসাব করা হয়, আর আপনার সেটিংসও সেখানেই থাকে।",
             {
-              "ios": "কয়েকটি সুবিধা Apple-এর পরিষেবা ব্যবহার করে, যার বিবরণ নিচে দেওয়া হলো।",
+              "ios": "কয়েকটি সুবিধা Apple ও Cloudflare-এর পরিষেবা ব্যবহার করে, যার বিবরণ নিচে দেওয়া হলো।",
               "android": "কয়েকটি সুবিধা Google-এর পরিষেবা ব্যবহার করে, যার বিবরণ নিচে দেওয়া হলো।"
             },
             "আমরা কেবল একটি তথ্যই পাই: আপনি নিজে আমাদের যে ইমেইল পাঠান।"
@@ -92,7 +95,10 @@
             "আপনার লোকেশন বা আপনি যেসব স্থান খোঁজেন",
             "আপনার নামাজের সেটিংস বা আপনি অ্যাপটি কীভাবে ব্যবহার করেন",
             "ক্যামেরার ছবি, ফটো, কন্টাক্ট বা মাইক্রোফোনের অডিও",
-            "বিজ্ঞাপন শনাক্তকারী, ডিভাইস শনাক্তকারী বা আপনার IP ঠিকানা"
+            {
+              "ios": "বিজ্ঞাপন শনাক্তকারী, ডিভাইস শনাক্তকারী বা আপনার IP ঠিকানা (নিচে বর্ণিত আজানের কণ্ঠের ফাইল পৌঁছে দিতে Cloudflare আপনার IP ঠিকানা দেখে, আর আমরা কিছু সংরক্ষণ করি না)",
+              "android": "বিজ্ঞাপন শনাক্তকারী, ডিভাইস শনাক্তকারী বা আপনার IP ঠিকানা"
+            }
           ]
         },
         "যেহেতু আমাদের কাছে কোনো ব্যক্তিগত তথ্য থাকে না, তাই আমরা তা কখনো বিক্রি বা শেয়ার করি না।"
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "Apple-এর পরিষেবা",
+        "ios": "Apple ও Cloudflare-এর পরিষেবা",
         "android": "Google-এর পরিষেবা"
       },
       "paragraphs": [
         {
-          "ios": "কয়েকটি সুবিধার জন্য অনলাইন পরিষেবা প্রয়োজন। এগুলোর ক্ষেত্রে Nidaa শুধু সুবিধাটির যা দরকার তা-ই সরাসরি Apple-এর কাছে পাঠায়, এবং Apple তা [Apple-এর গোপনীয়তা নীতি](https://www.apple.com/legal/privacy/) অনুযায়ী পরিচালনা করে। এটি কখনো আমাদের কাছে পাঠানো হয় না, এবং Nidaa এটি সংরক্ষণ করে না।",
+          "ios": "কয়েকটি সুবিধার জন্য অনলাইন পরিষেবা প্রয়োজন। নিচের সুবিধাগুলোর ক্ষেত্রে Nidaa শুধু সুবিধাটির যা দরকার তা-ই সরাসরি Apple-এর কাছে পাঠায়, এবং Apple তা [Apple-এর গোপনীয়তা নীতি](https://www.apple.com/legal/privacy/) অনুযায়ী পরিচালনা করে। এটি কখনো আমাদের কাছে পাঠানো হয় না, এবং Nidaa এটি সংরক্ষণ করে না।",
           "android": "কয়েকটি সুবিধার জন্য অনলাইন পরিষেবা প্রয়োজন। এগুলোর ক্ষেত্রে Nidaa শুধু সুবিধাটির যা দরকার তা-ই সরাসরি Google-এর কাছে পাঠায়, এবং Google তা [Google-এর গোপনীয়তা নীতি](https://policies.google.com/privacy) অনুযায়ী পরিচালনা করে। এটি কখনো আমাদের কাছে পাঠানো হয় না, এবং Nidaa এটি সংরক্ষণ করে না।"
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**আজানের কণ্ঠ**: আপনি যখন Nidaa খোলেন, তখন এটি নতুন আজানের কণ্ঠের জন্য Cloudflare (adhan.nidaaprayer.app)-এ থাকা একটি স্ট্যাটিক তালিকা পরীক্ষা করে এবং আপনার বেছে নেওয়া যেকোনো কণ্ঠ ডাউনলোড করে। এই অনুরোধগুলোতে কোনো অ্যাকাউন্ট বা ডিভাইস শনাক্তকারী থাকে না। ফাইলটি পৌঁছে দিতে Cloudflare আপনার IP ঠিকানা দেখে, যা [Cloudflare-এর গোপনীয়তা বিবৃতি](https://www.cloudflare.com/privacypolicy/) অনুযায়ী পরিচালিত হয়, এবং Nidaa কিছু সংরক্ষণ করে না।",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "ডেটা সংরক্ষণ ও নিরাপত্তা",
       "paragraphs": [
         "Nidaa যা কিছু সংরক্ষণ করে, তা আপনি বদলানো বা অ্যাপটি মুছে ফেলা পর্যন্ত আপনার ডিভাইসেই থাকে। সহায়তার ইমেইল আমরা কেবল ততদিনই রাখি, যতদিন আপনাকে সাহায্য করতে প্রয়োজন, অথবা আপনি মুছে ফেলতে বলা পর্যন্ত।",
-        "যেহেতু আমরা কোনো সার্ভার চালাই না এবং ব্যবহারকারীর কোনো তথ্য রাখি না, তাই আপনার এমন কোনো ডেটাবেস নেই যা ফাঁস হতে পারে। Apple বা Google-এর কাছে অনুরোধগুলো এনক্রিপ্ট করা সংযোগের মাধ্যমে যায়।"
+        {
+          "ios": "যেহেতু আমরা ব্যবহারকারীর কোনো তথ্য রাখি না, তাই আপনার এমন কোনো ডেটাবেস নেই যা ফাঁস হতে পারে। Apple ও Cloudflare-এর কাছে অনুরোধগুলো এনক্রিপ্ট করা সংযোগের মাধ্যমে যায়।",
+          "android": "যেহেতু আমরা কোনো সার্ভার চালাই না এবং ব্যবহারকারীর কোনো তথ্য রাখি না, তাই আপনার এমন কোনো ডেটাবেস নেই যা ফাঁস হতে পারে। Google-এর কাছে অনুরোধগুলো এনক্রিপ্ট করা সংযোগের মাধ্যমে যায়।"
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "আপনার পছন্দ",
       "paragraphs": [
         "আপনি ডিভাইসের সেটিংসে অনুমতিগুলো বন্ধ করতে পারেন, অ্যাপে আপনার সংরক্ষিত লোকেশন বদলাতে পারেন, অথবা অ্যাপটি মুছে ফেলে এর সংরক্ষিত সবকিছু সরিয়ে দিতে পারেন। যেহেতু আপনার সম্পর্কে আমাদের কাছে কোনো তথ্য নেই, তাই আমাদের কাছে চাওয়ার বা মুছে ফেলার মতো কিছু নেই।"
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "এই ওয়েবসাইট",
+      "paragraphs": [
+        "এই সাইটে কোনো অ্যানালিটিক্স, বিজ্ঞাপন বা কুকি নেই। আপনি যে ভাষা বেছে নেন, সাইটটি শুধু আপনার ব্রাউজারে তা মনে রাখে। এটি Cloudflare Workers-এ হোস্ট করা, এবং সাইটটি পৌঁছে দিতে Cloudflare আপনার IP ঠিকানার মতো কারিগরি তথ্য প্রক্রিয়া করতে পারে। দেখুন [Cloudflare-এর গোপনীয়তা বিবৃতি](https://www.cloudflare.com/privacypolicy/)।"
       ]
     },
     {

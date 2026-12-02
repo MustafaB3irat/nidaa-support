@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "27 Kasım 2026",
-    "android": "27 Kasım 2026"
+    "ios": "2 Aralık 2026",
+    "android": "2 Aralık 2026"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "Nidaa kişisel verilerinizi toplamaz, saklamaz ve satmaz.",
-            "Hesap yoktur, bize ait bir sunucu yoktur; reklam, analiz veya izleme de yoktur.",
+            {
+              "ios": "Hesap yoktur, kullanıcı verisi saklayan bir sunucu yoktur; reklam, analiz veya izleme de yoktur.",
+              "android": "Hesap yoktur, bize ait bir sunucu yoktur; reklam, analiz veya izleme de yoktur."
+            },
             "Namaz vakitleri ve kıble yönü cihazınızda hesaplanır, ayarlarınız da cihazınızda kalır.",
             {
-              "ios": "Bazı özellikler, aşağıda açıklanan Apple hizmetlerini kullanır.",
+              "ios": "Bazı özellikler, aşağıda açıklanan Apple ve Cloudflare hizmetlerini kullanır.",
               "android": "Bazı özellikler, aşağıda açıklanan Google hizmetlerini kullanır."
             },
             "Bize ulaşan tek veri, göndermeyi seçtiğiniz e-postalardır."
@@ -92,7 +95,10 @@
             "konumunuz veya aradığınız yerler",
             "namaz ayarlarınız veya uygulamayı nasıl kullandığınız",
             "kamera görüntüleri, fotoğraflar, kişiler veya mikrofon sesi",
-            "reklam tanımlayıcıları, cihaz tanımlayıcıları veya IP adresiniz"
+            {
+              "ios": "reklam tanımlayıcıları, cihaz tanımlayıcıları veya IP adresiniz (Cloudflare, aşağıda açıklanan ezan sesi dosyalarını sunmak için IP adresinizi görür ve biz hiçbir şey saklamayız)",
+              "android": "reklam tanımlayıcıları, cihaz tanımlayıcıları veya IP adresiniz"
+            }
           ]
         },
         "Hiçbir kişisel veri tutmadığımız için bu verileri hiçbir zaman satmayız veya paylaşmayız."
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "Apple hizmetleri",
+        "ios": "Apple ve Cloudflare hizmetleri",
         "android": "Google hizmetleri"
       },
       "paragraphs": [
         {
-          "ios": "Bazı özellikler çevrimiçi bir hizmete ihtiyaç duyar. Bu özellikler için Nidaa, yalnızca özelliğin ihtiyaç duyduğu bilgiyi doğrudan Apple'a gönderir; Apple bu bilgiyi [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamında işler. Bu bilgi hiçbir zaman bize gönderilmez ve Nidaa onu saklamaz.",
+          "ios": "Bazı özellikler çevrimiçi bir hizmete ihtiyaç duyar. Aşağıdaki özellikler için Nidaa, yalnızca özelliğin ihtiyaç duyduğu bilgiyi doğrudan Apple'a gönderir; Apple bu bilgiyi [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamında işler. Bu bilgi hiçbir zaman bize gönderilmez ve Nidaa onu saklamaz.",
           "android": "Bazı özellikler çevrimiçi bir hizmete ihtiyaç duyar. Bu özellikler için Nidaa, yalnızca özelliğin ihtiyaç duyduğu bilgiyi doğrudan Google'a gönderir; Google bu bilgiyi [Google Gizlilik Politikası](https://policies.google.com/privacy) kapsamında işler. Bu bilgi hiçbir zaman bize gönderilmez ve Nidaa onu saklamaz."
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**Ezan sesleri**: Nidaa'yı açtığınızda uygulama, yeni ezan sesleri için Cloudflare (adhan.nidaaprayer.app) üzerinde barındırılan statik bir kataloğu kontrol eder ve seçtiğiniz sesi indirir. Bu istekler herhangi bir hesap veya cihaz tanımlayıcısı taşımaz. Cloudflare, dosyayı sunmak için IP adresinizi görür ve bunu [Cloudflare'ın gizlilik bildirimi](https://www.cloudflare.com/privacypolicy/) kapsamında işler; Nidaa hiçbir şey saklamaz.",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "Verilerin saklanması ve güvenlik",
       "paragraphs": [
         "Nidaa'nın kaydettiği her şey, siz değiştirene veya uygulamayı silene kadar cihazınızda kalır. Destek e-postalarını yalnızca size yardımcı olmak için gerektiği sürece veya siz silmemizi isteyene kadar saklarız.",
-        "Hiçbir sunucu işletmediğimiz ve hiçbir kullanıcı verisi tutmadığımız için, size ait ihlal edilebilecek bir veritabanı yoktur. Apple veya Google'a yapılan istekler şifreli bağlantılar üzerinden gönderilir."
+        {
+          "ios": "Hiçbir kullanıcı verisi tutmadığımız için, size ait ihlal edilebilecek bir veritabanı yoktur. Apple ve Cloudflare'a yapılan istekler şifreli bağlantılar üzerinden gönderilir.",
+          "android": "Hiçbir sunucu işletmediğimiz ve hiçbir kullanıcı verisi tutmadığımız için, size ait ihlal edilebilecek bir veritabanı yoktur. Google'a yapılan istekler şifreli bağlantılar üzerinden gönderilir."
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "Seçimleriniz",
       "paragraphs": [
         "İzinleri cihazınızın ayarlarından kapatabilir, kayıtlı konumunuzu uygulamada değiştirebilir veya uygulamayı silerek sakladığı her şeyi kaldırabilirsiniz. Hakkınızda hiçbir veri tutmadığımız için bizden talep edilecek veya silinecek bir şey yoktur."
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "Bu web sitesi",
+      "paragraphs": [
+        "Bu sitede analiz, reklam veya çerez yoktur. Seçtiğiniz dili yalnızca tarayıcınızda hatırlar. Site Cloudflare Workers üzerinde barındırılır ve Cloudflare, siteyi sunmak için IP adresiniz gibi teknik bilgileri işleyebilir. [Cloudflare'ın gizlilik bildirimine](https://www.cloudflare.com/privacypolicy/) bakın."
       ]
     },
     {

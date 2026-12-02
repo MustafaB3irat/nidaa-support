@@ -39,6 +39,8 @@ PRIVACY = ROOT / "content" / "privacy"
 
 APP_ID = "6818994960"
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mustafabirat.nidaa"
+# Set to True once Nidaa is live on Google Play to emit the Google Play badge link.
+INCLUDE_PLAY_STORE = False
 # App Store Connect campaign tags, so App Analytics counts downloads that came from the site.
 # PROVIDER_TOKEN is the "pt" value of a campaign link made in App Store Connect
 # (App Analytics, Campaigns). Empty: the links carry no tag.
@@ -74,20 +76,20 @@ OG_LOCALE = {
 }
 
 # Real App Store reviews, quoted as written, shown with a first name and last initial.
-# A page shows the reviews in its own language first. "country" is in the review's language.
+# A page shows the reviews in its own language first. "country" names a key under praise in content/home/<lang>.json.
 REVIEWS = [
     {"lang": "en", "title": "Great app",
      "text": "The athan is clear and beautiful, the prayer times are accurate, and the reminders arrive right when I need them. Everything is clean and intuitive, with no clutter or confusing menus.",
-     "by": "Hiba B.", "country": "United States"},
+     "by": "Hiba B.", "country": "united_states"},
     {"lang": "en", "title": "Neat design, no ads",
      "text": "It’s nice to hear the Athan here in Mountain View, even if it’s from my phone. I really liked the map view of nearby mosques.",
-     "by": "Mohammad M.", "country": "United States"},
+     "by": "Mohammad M.", "country": "united_states"},
     {"lang": "en", "title": "Excellent app",
      "text": "Simple, user-friendly, and very helpful for keeping track of prayer times. Highly recommended.",
-     "by": "Hamzah A.", "country": "United States"},
+     "by": "Hamzah A.", "country": "united_states"},
     {"lang": "ar", "title": "برنامج أكثر من رائع!",
      "text": "أول برنامج مجاني بدون إعلانات. خلفية مريحة جدا ومواقيت صلاة دقيقة.",
-     "by": "نور الهدى", "country": "الولايات المتحدة"},
+     "by": "نور الهدى", "country": "united_states"},
 ]
 
 # One bare line icon per item of "Everything around the five prayers", in the same order.
@@ -175,23 +177,31 @@ def check_structure(code: str, data: dict, english: dict) -> list[str]:
 def store_badges(code: str, here: str, d: dict, lazy: bool) -> str:
     badge = code if code in BADGES else "en"
     eager = "" if not lazy else ' loading="lazy"'
-    return (
-        '<div class="stores">\n'
-        f'      <a class="store" href="{app_store_url(CAMPAIGN)}"><img src="{rel(here, f"img/app-store-badge-{badge}.svg")}" alt="{d["store"]["app_store_alt"]}" width="150" height="50"{eager}></a>\n'
-        f'      <a class="store play" href="{PLAY_URL}"><img src="{rel(here, f"img/google-play-badge-{badge}.png")}" alt="{d["store"]["play_alt"]}" width="168" height="50" loading="lazy"></a>\n'
-        f'      <img class="qr" src="{rel(here, QR_IMAGE)}" alt="{d["store"]["qr_alt"]}" width="100" height="100" loading="lazy">\n'
-        "    </div>"
+    lines = [
+        '<div class="stores">',
+        f'      <a class="store" href="{esc(app_store_url(CAMPAIGN))}"><img src="{rel(here, f"img/app-store-badge-{badge}.svg")}" alt="{d["store"]["app_store_alt"]}" width="150" height="50"{eager}></a>',
+    ]
+    if INCLUDE_PLAY_STORE:
+        lines.append(
+            f'      <a class="store play" href="{esc(PLAY_URL)}"><img src="{rel(here, f"img/google-play-badge-{badge}.png")}" alt="{d["store"]["play_alt"]}" width="168" height="50" loading="lazy"></a>'
+        )
+    lines.append(
+        f'      <img class="qr" src="{rel(here, QR_IMAGE)}" alt="{d["store"]["qr_alt"]}" width="100" height="100" loading="lazy">'
     )
+    lines.append("    </div>")
+    return "\n".join(lines)
 
 
-def review_cards(code: str) -> str:
+def review_cards(code: str, praise: dict) -> str:
     ordered = [r for r in REVIEWS if r["lang"] == code] + [r for r in REVIEWS if r["lang"] != code]
     cards = []
     for r in ordered:
         attrs = "" if r["lang"] == code else f' lang="{r["lang"]}" dir="{LANG_DIR[r["lang"]]}"'
+        author = f'<span{attrs}>{esc(r["by"])}</span>' if attrs else esc(r["by"])
+        country = esc(praise[r["country"]])
         cards.append(
-            f'    <li class="rv"{attrs}><blockquote><p class="praise-head">{esc(r["title"])}</p><p>{esc(r["text"])}</p></blockquote>'
-            f'<p class="praise-by">{esc(r["by"])} · {esc(r["country"])}</p></li>'
+            f'    <li class="rv"><blockquote{attrs}><p class="praise-head">{esc(r["title"])}</p><p>{esc(r["text"])}</p></blockquote>'
+            f'<p class="praise-by">{author} · {country}</p></li>'
         )
     return "\n".join(cards)
 
@@ -279,7 +289,7 @@ def page(code: str, d: dict, ui: dict, available: list[str]) -> str:
   <h2 id="praise-title" class="rv">{d["praise"]["title"]}</h2>
   <p class="praise-score rv"><b>{RATING}</b><span aria-hidden="true">{STARS}</span></p>
   <ul>
-{review_cards(code)}
+{review_cards(code, d["praise"])}
   </ul>
 </section>
 

@@ -2,10 +2,6 @@
    The navy stage is the page's one dark moment; app screens stay as Nidaa draws them.
    Motion: transform and opacity only, one curve, plays once, none with reduced motion. */
 
-/* Google Play switch: the official badges are in img/google-play-badge-en.png and -ar.png.
-   Delete this rule once Nidaa is live on Google Play to show them on both pages. */
-.store.play { display: none; }
-
 .home {
   --curve: cubic-bezier(0.22, 0.61, 0.36, 1);
   --rise: 28px;

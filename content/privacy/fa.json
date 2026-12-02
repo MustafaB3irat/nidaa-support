@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "۲۷ نوامبر ۲۰۲۶",
-    "android": "۲۷ نوامبر ۲۰۲۶"
+    "ios": "۲ دسامبر ۲۰۲۶",
+    "android": "۲ دسامبر ۲۰۲۶"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "نداء داده‌های شخصی شما را جمع‌آوری، ذخیره یا فروش نمی‌کند.",
-            "نه حساب کاربری در کار است، نه سروری از ما، و نه تبلیغات، تحلیل یا ردیابی.",
+            {
+              "ios": "نه حساب کاربری در کار است، نه سروری که داده‌های کاربران را ذخیره کند، و نه تبلیغات، تحلیل یا ردیابی.",
+              "android": "نه حساب کاربری در کار است، نه سروری از ما، و نه تبلیغات، تحلیل یا ردیابی."
+            },
             "اوقات شرعی و جهت قبله روی دستگاه شما محاسبه می‌شوند و تنظیمات شما همان‌جا می‌ماند.",
             {
-              "ios": "چند قابلیت از سرویس‌های Apple استفاده می‌کنند که در ادامه شرح داده شده‌اند.",
+              "ios": "چند قابلیت از سرویس‌های Apple و Cloudflare استفاده می‌کنند که در ادامه شرح داده شده‌اند.",
               "android": "چند قابلیت از سرویس‌های Google استفاده می‌کنند که در ادامه شرح داده شده‌اند."
             },
             "تنها داده‌ای که ممکن است به دست ما برسد، ایمیلی است که خودتان تصمیم می‌گیرید برایمان بفرستید."
@@ -92,7 +95,10 @@
             "موقعیت مکانی شما یا مکان‌هایی که جستجو می‌کنید",
             "تنظیمات نماز شما یا نحوهٔ استفاده‌تان از برنامه",
             "تصاویر دوربین، عکس‌ها، مخاطبان یا صدای میکروفون",
-            "شناسه‌های تبلیغاتی، شناسه‌های دستگاه یا نشانی IP شما"
+            {
+              "ios": "شناسه‌های تبلیغاتی، شناسه‌های دستگاه یا نشانی IP شما (Cloudflare برای ارائهٔ فایل‌های صدای اذان، که در ادامه شرح داده شده، نشانی IP شما را می‌بیند و ما چیزی ذخیره نمی‌کنیم)",
+              "android": "شناسه‌های تبلیغاتی، شناسه‌های دستگاه یا نشانی IP شما"
+            }
           ]
         },
         "چون هیچ دادهٔ شخصی‌ای نزد ما نیست، هرگز آن را نمی‌فروشیم و با کسی به اشتراک نمی‌گذاریم."
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "سرویس‌های Apple",
+        "ios": "سرویس‌های Apple و Cloudflare",
         "android": "سرویس‌های Google"
       },
       "paragraphs": [
         {
-          "ios": "چند قابلیت به یک سرویس آنلاین نیاز دارند. برای این موارد، نداء فقط آنچه را قابلیت لازم دارد مستقیماً به Apple می‌فرستد که طبق [سیاست حفظ حریم خصوصی Apple](https://www.apple.com/legal/privacy/) با آن رفتار می‌کند. این اطلاعات هرگز برای ما فرستاده نمی‌شود و نداء آن را ذخیره نمی‌کند.",
+          "ios": "چند قابلیت به یک سرویس آنلاین نیاز دارند. برای قابلیت‌های زیر، نداء فقط آنچه را قابلیت لازم دارد مستقیماً به Apple می‌فرستد که طبق [سیاست حفظ حریم خصوصی Apple](https://www.apple.com/legal/privacy/) با آن رفتار می‌کند. این اطلاعات هرگز برای ما فرستاده نمی‌شود و نداء آن را ذخیره نمی‌کند.",
           "android": "چند قابلیت به یک سرویس آنلاین نیاز دارند. برای این موارد، نداء فقط آنچه را قابلیت لازم دارد مستقیماً به Google می‌فرستد که طبق [سیاست حفظ حریم خصوصی Google](https://policies.google.com/privacy) با آن رفتار می‌کند. این اطلاعات هرگز برای ما فرستاده نمی‌شود و نداء آن را ذخیره نمی‌کند."
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**صداهای اذان**: وقتی نداء را باز می‌کنید، یک فهرست ثابت روی Cloudflare (adhan.nidaaprayer.app) را برای صداهای جدید اذان بررسی می‌کند و هر صدایی را که انتخاب کنید دانلود می‌کند. این درخواست‌ها هیچ شناسهٔ حساب یا دستگاهی همراه ندارند. Cloudflare برای ارائهٔ فایل، نشانی IP شما را می‌بیند و طبق [بیانیهٔ حریم خصوصی Cloudflare](https://www.cloudflare.com/privacypolicy/) با آن رفتار می‌کند، و نداء چیزی ذخیره نمی‌کند.",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "نگهداری و امنیت داده‌ها",
       "paragraphs": [
         "هر چه نداء ذخیره می‌کند روی دستگاه شما می‌ماند تا زمانی که آن را تغییر دهید یا برنامه را حذف کنید. ایمیل‌های پشتیبانی را فقط تا زمانی که برای کمک به شما لازم است نگه می‌داریم، یا تا وقتی که از ما بخواهید حذفشان کنیم.",
-        "چون هیچ سروری نداریم و هیچ دادهٔ کاربری نزد ما نیست، پایگاه داده‌ای از اطلاعات شما وجود ندارد که بتواند مورد نفوذ قرار گیرد. درخواست‌ها به Apple یا Google از طریق اتصال‌های رمزگذاری‌شده ارسال می‌شوند."
+        {
+          "ios": "چون هیچ دادهٔ کاربری نزد ما نیست، پایگاه داده‌ای از اطلاعات شما وجود ندارد که بتواند مورد نفوذ قرار گیرد. درخواست‌ها به Apple و Cloudflare از طریق اتصال‌های رمزگذاری‌شده ارسال می‌شوند.",
+          "android": "چون هیچ سروری نداریم و هیچ دادهٔ کاربری نزد ما نیست، پایگاه داده‌ای از اطلاعات شما وجود ندارد که بتواند مورد نفوذ قرار گیرد. درخواست‌ها به Google از طریق اتصال‌های رمزگذاری‌شده ارسال می‌شوند."
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "انتخاب‌های شما",
       "paragraphs": [
         "می‌توانید مجوزها را در تنظیمات دستگاهتان خاموش کنید، موقعیت ذخیره‌شده را در برنامه تغییر دهید یا برنامه را حذف کنید تا هر چه ذخیره کرده پاک شود. چون هیچ داده‌ای دربارهٔ شما نزد ما نیست، چیزی برای درخواست از ما یا حذف کردن وجود ندارد."
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "این وب‌سایت",
+      "paragraphs": [
+        "این سایت هیچ ابزار تحلیل، تبلیغات یا کوکی ندارد. فقط زبانی را که انتخاب می‌کنید، آن هم تنها در مرورگر خودتان، به خاطر می‌سپارد. این سایت روی Cloudflare Workers میزبانی می‌شود و Cloudflare ممکن است برای ارائهٔ آن، اطلاعات فنی مانند نشانی IP شما را پردازش کند. [بیانیهٔ حریم خصوصی Cloudflare](https://www.cloudflare.com/privacypolicy/) را ببینید."
       ]
     },
     {
