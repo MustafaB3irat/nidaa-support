@@ -142,7 +142,7 @@
       },
       "paragraphs": [
         {
-          "ios": "Bazı özellikler çevrimiçi bir hizmete ihtiyaç duyar. Aşağıdaki özellikler için Nidaa, yalnızca özelliğin ihtiyaç duyduğu bilgiyi doğrudan Apple'a gönderir; Apple bu bilgiyi [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamında işler. Bu bilgi hiçbir zaman bize gönderilmez ve Nidaa onu saklamaz.",
+          "ios": "Bazı özellikler çevrimiçi bir hizmete ihtiyaç duyar. Aşağıdaki listede yer alan özellikler için Nidaa, yalnızca özelliğin ihtiyaç duyduğu bilgiyi doğrudan Apple'a gönderir; Apple bu bilgiyi [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) kapsamında işler. Bu bilgi hiçbir zaman bize gönderilmez ve Nidaa onu saklamaz.",
           "android": "Bazı özellikler çevrimiçi bir hizmete ihtiyaç duyar. Bu özellikler için Nidaa, yalnızca özelliğin ihtiyaç duyduğu bilgiyi doğrudan Google'a gönderir; Google bu bilgiyi [Google Gizlilik Politikası](https://policies.google.com/privacy) kapsamında işler. Bu bilgi hiçbir zaman bize gönderilmez ve Nidaa onu saklamaz."
         },
         {
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "text": "**Ezan sesleri**: Nidaa'yı açtığınızda uygulama, yeni ezan sesleri için Cloudflare (adhan.nidaaprayer.app) üzerinde barındırılan statik bir kataloğu kontrol eder ve seçtiğiniz sesi indirir. Bu istekler herhangi bir hesap veya cihaz tanımlayıcısı taşımaz. Cloudflare, dosyayı sunmak için IP adresinizi görür ve bunu [Cloudflare'ın gizlilik bildirimi](https://www.cloudflare.com/privacypolicy/) kapsamında işler; Nidaa hiçbir şey saklamaz.",
+          "text": "**Ezan sesleri**: Nidaa'yı açtığınızda uygulama, yeni ezan sesleri için Cloudflare (adhan.nidaaprayer.app) üzerinde barındırılan statik bir kataloğu kontrol eder ve seçtiğiniz sesi indirir. Bu istekler herhangi bir hesap veya cihaz tanımlayıcısı taşımaz. Cloudflare, dosyayı sunmak için IP adresinizi görür ve bunu [Cloudflare'ın gizlilik bildirimi](https://www.cloudflare.com/privacypolicy/) kapsamında işler; biz hiçbir şey saklamayız.",
           "platforms": ["ios"]
         },
         {

@@ -142,7 +142,7 @@
       },
       "paragraphs": [
         {
-          "ios": "Algunas funciones necesitan un servicio en línea. Para las funciones siguientes, Nidaa envía solo lo que la función necesita directamente a Apple, que lo gestiona conforme a su [política de privacidad](https://www.apple.com/legal/privacy/). Nunca se nos envía y Nidaa no lo almacena.",
+          "ios": "Algunas funciones necesitan un servicio en línea. Para las funciones de la siguiente lista, Nidaa envía solo lo que la función necesita directamente a Apple, que lo gestiona conforme a su [política de privacidad](https://www.apple.com/legal/privacy/). Nunca se nos envía y Nidaa no lo almacena.",
           "android": "Algunas funciones necesitan un servicio en línea. Para ellas, Nidaa envía solo lo que la función necesita directamente a Google, que lo gestiona conforme a su [política de privacidad](https://policies.google.com/privacy). Nunca se nos envía y Nidaa no lo almacena."
         },
         {
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "text": "**Voces del adhán**: cuando abres Nidaa, comprueba si hay nuevas voces del adhán en un catálogo estático alojado en Cloudflare (adhan.nidaaprayer.app) y descarga la voz que elijas. Estas solicitudes no llevan ningún identificador de cuenta ni de dispositivo. Cloudflare ve tu dirección IP para entregar el archivo, conforme a la [declaración de privacidad de Cloudflare](https://www.cloudflare.com/privacypolicy/), y Nidaa no almacena nada.",
+          "text": "**Voces del adhán**: cuando abres Nidaa, comprueba si hay nuevas voces del adhán en un catálogo estático alojado en Cloudflare (adhan.nidaaprayer.app) y descarga la voz que elijas. Estas solicitudes no llevan ningún identificador de cuenta ni de dispositivo. Cloudflare ve tu dirección IP para entregar el archivo, conforme a la [declaración de privacidad de Cloudflare](https://www.cloudflare.com/privacypolicy/), y nosotros no guardamos nada.",
           "platforms": ["ios"]
         },
         {

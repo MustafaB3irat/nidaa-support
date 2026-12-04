@@ -142,7 +142,7 @@
       },
       "paragraphs": [
         {
-          "ios": "Einige Funktionen brauchen einen Online-Dienst. Für die Funktionen unten sendet Nidaa nur das, was die Funktion benötigt, direkt an Apple, das es gemäß seiner [Datenschutzrichtlinie](https://www.apple.com/legal/privacy/) verarbeitet. Es wird nie an uns gesendet, und Nidaa speichert es nicht.",
+          "ios": "Einige Funktionen brauchen einen Online-Dienst. Für die Funktionen in der Liste unten sendet Nidaa nur das, was die Funktion benötigt, direkt an Apple, das es gemäß seiner [Datenschutzrichtlinie](https://www.apple.com/legal/privacy/) verarbeitet. Es wird nie an uns gesendet, und Nidaa speichert es nicht.",
           "android": "Einige Funktionen brauchen einen Online-Dienst. Dafür sendet Nidaa nur das, was die Funktion benötigt, direkt an Google, das es gemäß seiner [Datenschutzerklärung](https://policies.google.com/privacy) verarbeitet. Es wird nie an uns gesendet, und Nidaa speichert es nicht."
         },
         {
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "text": "**Adhan-Stimmen**: Wenn du Nidaa öffnest, prüft die App einen statischen Katalog auf Cloudflare (adhan.nidaaprayer.app) auf neue Adhan-Stimmen und lädt jede Stimme herunter, die du auswählst. Diese Anfragen enthalten weder eine Konto- noch eine Gerätekennung. Cloudflare sieht deine IP-Adresse, um die Datei auszuliefern, gemäß der [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/privacypolicy/), und Nidaa speichert nichts.",
+          "text": "**Adhan-Stimmen**: Wenn du Nidaa öffnest, prüft die App einen statischen Katalog auf Cloudflare (adhan.nidaaprayer.app) auf neue Adhan-Stimmen und lädt jede Stimme herunter, die du auswählst. Diese Anfragen enthalten weder eine Konto- noch eine Gerätekennung. Cloudflare sieht deine IP-Adresse, um die Datei auszuliefern, gemäß der [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/privacypolicy/), und wir speichern nichts.",
           "platforms": ["ios"]
         },
         {

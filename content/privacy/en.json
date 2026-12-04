@@ -142,7 +142,7 @@
       },
       "paragraphs": [
         {
-          "ios": "A few features need an online service. For the features below, Nidaa sends only what the feature needs directly to Apple, which handles it under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/). It is never sent to us, and Nidaa does not store it.",
+          "ios": "A few features need an online service. For the features in the list below, Nidaa sends only what the feature needs directly to Apple, which handles it under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/). It is never sent to us, and Nidaa does not store it.",
           "android": "A few features need an online service. For these, Nidaa sends only what the feature needs directly to Google, which handles it under the [Google Privacy Policy](https://policies.google.com/privacy). It is never sent to us, and Nidaa does not store it."
         },
         {
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "text": "**Adhan voices**: when you open Nidaa, it checks a static catalog on Cloudflare (adhan.nidaaprayer.app) for new adhan voices and downloads any voice you choose. These requests carry no account or device identifier. Cloudflare sees your IP address to serve the file, under [Cloudflare’s privacy statement](https://www.cloudflare.com/privacypolicy/), and Nidaa stores nothing.",
+          "text": "**Adhan voices**: when you open Nidaa, it checks a static catalog on Cloudflare (adhan.nidaaprayer.app) for new adhan voices and downloads any voice you choose. These requests carry no account or device identifier. Cloudflare sees your IP address to serve the file, under [Cloudflare’s privacy statement](https://www.cloudflare.com/privacypolicy/), and we store nothing.",
           "platforms": ["ios"]
         },
         {

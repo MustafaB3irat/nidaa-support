@@ -142,7 +142,7 @@
       },
       "paragraphs": [
         {
-          "ios": "Quelques fonctionnalités nécessitent un service en ligne. Pour les fonctionnalités ci-dessous, Nidaa envoie uniquement ce dont la fonctionnalité a besoin, directement à Apple, qui le traite conformément à sa [politique de confidentialité](https://www.apple.com/legal/privacy/). Ces informations ne nous sont jamais envoyées, et Nidaa ne les stocke pas.",
+          "ios": "Quelques fonctionnalités nécessitent un service en ligne. Pour les fonctionnalités de la liste ci-dessous, Nidaa envoie uniquement ce dont la fonctionnalité a besoin, directement à Apple, qui le traite conformément à sa [politique de confidentialité](https://www.apple.com/legal/privacy/). Ces informations ne nous sont jamais envoyées, et Nidaa ne les stocke pas.",
           "android": "Quelques fonctionnalités nécessitent un service en ligne. Pour celles-ci, Nidaa envoie uniquement ce dont la fonctionnalité a besoin, directement à Google, qui le traite conformément à ses [règles de confidentialité](https://policies.google.com/privacy). Ces informations ne nous sont jamais envoyées, et Nidaa ne les stocke pas."
         },
         {
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "text": "**Voix d’adhan** : lorsque vous ouvrez Nidaa, l’application consulte un catalogue statique hébergé sur Cloudflare (adhan.nidaaprayer.app) pour vérifier la présence de nouvelles voix d’adhan et télécharge celle que vous choisissez. Ces requêtes ne contiennent aucun identifiant de compte ni d’appareil. Cloudflare voit votre adresse IP pour fournir le fichier, conformément à la [déclaration de confidentialité de Cloudflare](https://www.cloudflare.com/privacypolicy/), et Nidaa ne stocke rien.",
+          "text": "**Voix d’adhan** : lorsque vous ouvrez Nidaa, l’application consulte un catalogue statique hébergé sur Cloudflare (adhan.nidaaprayer.app) pour vérifier la présence de nouvelles voix d’adhan et télécharge celle que vous choisissez. Ces requêtes ne contiennent aucun identifiant de compte ni d’appareil. Cloudflare voit votre adresse IP pour fournir le fichier, conformément à la [déclaration de confidentialité de Cloudflare](https://www.cloudflare.com/privacypolicy/), et nous ne stockons rien.",
           "platforms": ["ios"]
         },
         {

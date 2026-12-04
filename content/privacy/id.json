@@ -142,7 +142,7 @@
       },
       "paragraphs": [
         {
-          "ios": "Beberapa fitur memerlukan layanan online. Untuk fitur di bawah ini, Nidaa hanya mengirim data yang dibutuhkan fitur tersebut langsung ke Apple, yang menanganinya sesuai dengan [Kebijakan Privasi Apple](https://www.apple.com/legal/privacy/). Data ini tidak pernah dikirim kepada kami, dan Nidaa tidak menyimpannya.",
+          "ios": "Beberapa fitur memerlukan layanan online. Untuk fitur dalam daftar di bawah ini, Nidaa hanya mengirim data yang dibutuhkan fitur tersebut langsung ke Apple, yang menanganinya sesuai dengan [Kebijakan Privasi Apple](https://www.apple.com/legal/privacy/). Data ini tidak pernah dikirim kepada kami, dan Nidaa tidak menyimpannya.",
           "android": "Beberapa fitur memerlukan layanan online. Untuk fitur ini, Nidaa hanya mengirim data yang dibutuhkan fitur tersebut langsung ke Google, yang menanganinya sesuai dengan [Kebijakan Privasi Google](https://policies.google.com/privacy). Data ini tidak pernah dikirim kepada kami, dan Nidaa tidak menyimpannya."
         },
         {
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "text": "**Suara azan**: saat Anda membuka Nidaa, aplikasi memeriksa katalog statis di Cloudflare (adhan.nidaaprayer.app) untuk mencari suara azan baru dan mengunduh suara mana pun yang Anda pilih. Permintaan ini tidak membawa ID akun atau ID perangkat apa pun. Cloudflare melihat alamat IP Anda untuk menyajikan file tersebut, sesuai dengan [pernyataan privasi Cloudflare](https://www.cloudflare.com/privacypolicy/), dan Nidaa tidak menyimpan apa pun.",
+          "text": "**Suara azan**: saat Anda membuka Nidaa, aplikasi memeriksa katalog statis di Cloudflare (adhan.nidaaprayer.app) untuk mencari suara azan baru dan mengunduh suara mana pun yang Anda pilih. Permintaan ini tidak membawa ID akun atau ID perangkat apa pun. Cloudflare melihat alamat IP Anda untuk menyajikan file tersebut, sesuai dengan [pernyataan privasi Cloudflare](https://www.cloudflare.com/privacypolicy/), dan kami tidak menyimpan apa pun.",
           "platforms": ["ios"]
         },
         {

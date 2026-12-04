@@ -142,7 +142,7 @@
       },
       "paragraphs": [
         {
-          "ios": "Wasu fasaloli suna buƙatar sabis na intanet. Don fasalolin da ke ƙasa, Nidaa na aika abin da fasalin ke buƙata kawai, kai tsaye zuwa Apple, wadda ke sarrafa shi ƙarƙashin [Manufar Sirri ta Apple](https://www.apple.com/legal/privacy/). Ba a taɓa aiko mana da shi ba, kuma Nidaa ba ta adana shi.",
+          "ios": "Wasu fasaloli suna buƙatar sabis na intanet. Don fasalolin cikin jerin da ke ƙasa, Nidaa na aika abin da fasalin ke buƙata kawai, kai tsaye zuwa Apple, wadda ke sarrafa shi ƙarƙashin [Manufar Sirri ta Apple](https://www.apple.com/legal/privacy/). Ba a taɓa aiko mana da shi ba, kuma Nidaa ba ta adana shi.",
           "android": "Wasu fasaloli suna buƙatar sabis na intanet. Don waɗannan, Nidaa na aika abin da fasalin ke buƙata kawai, kai tsaye zuwa Google, wadda ke sarrafa shi ƙarƙashin [Manufar Sirri ta Google](https://policies.google.com/privacy). Ba a taɓa aiko mana da shi ba, kuma Nidaa ba ta adana shi."
         },
         {
@@ -169,7 +169,7 @@
           ]
         },
         {
-          "text": "**Muryoyin kiran salla**: idan kun buɗe Nidaa, tana duba wani tsayayyen jerin fayiloli da ke kan Cloudflare (adhan.nidaaprayer.app) don sabbin muryoyin kiran salla, sannan ta sauke kowace murya da kuka zaɓa. Waɗannan buƙatun ba sa ɗauke da lambar asusu ko ta na'ura. Cloudflare tana ganin adireshin IP ɗinku don isar da fayil ɗin, ƙarƙashin [sanarwar sirri ta Cloudflare](https://www.cloudflare.com/privacypolicy/), kuma Nidaa ba ta adana komai.",
+          "text": "**Muryoyin kiran salla**: idan kun buɗe Nidaa, tana duba wani tsayayyen jerin fayiloli da ke kan Cloudflare (adhan.nidaaprayer.app) don sabbin muryoyin kiran salla, sannan ta sauke kowace murya da kuka zaɓa. Waɗannan buƙatun ba sa ɗauke da lambar asusu ko ta na'ura. Cloudflare tana ganin adireshin IP ɗinku don isar da fayil ɗin, ƙarƙashin [sanarwar sirri ta Cloudflare](https://www.cloudflare.com/privacypolicy/), kuma ba ma adana komai.",
           "platforms": ["ios"]
         },
         {
