@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "27 November 2026",
-    "android": "27 November 2026"
+    "ios": "2 Disember 2026",
+    "android": "2 Disember 2026"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "Nidaa tidak mengumpul, menyimpan atau menjual data peribadi anda.",
-            "Tiada akaun, tiada pelayan milik kami, dan tiada iklan, analitik atau penjejakan.",
+            {
+              "ios": "Tiada akaun, tiada pelayan yang menyimpan data pengguna, dan tiada iklan, analitik atau penjejakan.",
+              "android": "Tiada akaun, tiada pelayan milik kami, dan tiada iklan, analitik atau penjejakan."
+            },
             "Waktu solat dan arah Kiblat dikira pada peranti anda, dan tetapan anda kekal di situ.",
             {
-              "ios": "Beberapa ciri menggunakan perkhidmatan daripada Apple, seperti yang diterangkan di bawah.",
+              "ios": "Beberapa ciri menggunakan perkhidmatan daripada Apple dan Cloudflare, seperti yang diterangkan di bawah.",
               "android": "Beberapa ciri menggunakan perkhidmatan daripada Google, seperti yang diterangkan di bawah."
             },
             "Satu-satunya data yang pernah kami terima ialah e-mel yang anda pilih untuk dihantar kepada kami."
@@ -92,7 +95,10 @@
             "lokasi anda atau tempat yang anda cari",
             "tetapan solat anda atau cara anda menggunakan aplikasi",
             "imej kamera, foto, kenalan atau audio mikrofon",
-            "pengecam pengiklanan, pengecam peranti atau alamat IP anda"
+            {
+              "ios": "pengecam pengiklanan, pengecam peranti atau alamat IP anda (Cloudflare melihat alamat IP anda untuk menyampaikan fail suara azan, seperti yang diterangkan di bawah, dan kami tidak menyimpan apa-apa)",
+              "android": "pengecam pengiklanan, pengecam peranti atau alamat IP anda"
+            }
           ]
         },
         "Oleh sebab kami tidak memegang sebarang data peribadi, kami tidak pernah menjual atau berkongsinya."
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "Perkhidmatan daripada Apple",
+        "ios": "Perkhidmatan daripada Apple dan Cloudflare",
         "android": "Perkhidmatan daripada Google"
       },
       "paragraphs": [
         {
-          "ios": "Beberapa ciri memerlukan perkhidmatan dalam talian. Untuk ciri ini, Nidaa menghantar hanya apa yang diperlukan oleh ciri tersebut terus kepada Apple, yang mengendalikannya di bawah [Dasar Privasi Apple](https://www.apple.com/legal/privacy/). Ia tidak pernah dihantar kepada kami, dan Nidaa tidak menyimpannya.",
+          "ios": "Beberapa ciri memerlukan perkhidmatan dalam talian. Untuk ciri dalam senarai di bawah, Nidaa menghantar hanya apa yang diperlukan oleh ciri tersebut terus kepada Apple, yang mengendalikannya di bawah [Dasar Privasi Apple](https://www.apple.com/legal/privacy/). Ia tidak pernah dihantar kepada kami, dan Nidaa tidak menyimpannya.",
           "android": "Beberapa ciri memerlukan perkhidmatan dalam talian. Untuk ciri ini, Nidaa menghantar hanya apa yang diperlukan oleh ciri tersebut terus kepada Google, yang mengendalikannya di bawah [Dasar Privasi Google](https://policies.google.com/privacy). Ia tidak pernah dihantar kepada kami, dan Nidaa tidak menyimpannya."
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**Suara azan**: apabila anda membuka Nidaa, ia menyemak katalog statik pada Cloudflare (adhan.nidaaprayer.app) untuk suara azan baharu dan memuat turun mana-mana suara yang anda pilih. Permintaan ini tidak membawa sebarang pengecam akaun atau peranti. Cloudflare melihat alamat IP anda untuk menyampaikan fail tersebut, di bawah [kenyataan privasi Cloudflare](https://www.cloudflare.com/privacypolicy/), dan kami tidak menyimpan apa-apa.",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "Pengekalan dan keselamatan data",
       "paragraphs": [
         "Semua yang disimpan oleh Nidaa kekal pada peranti anda sehingga anda menukarnya atau memadam aplikasi. Kami menyimpan e-mel sokongan hanya selama yang diperlukan untuk membantu anda, atau sehingga anda meminta kami memadamkannya.",
-        "Oleh sebab kami tidak mengendalikan pelayan dan tidak memegang data pengguna, tiada pangkalan data anda yang boleh dibolosi. Permintaan kepada Apple atau Google dihantar melalui sambungan yang disulitkan."
+        {
+          "ios": "Oleh sebab kami tidak memegang data pengguna, tiada pangkalan data anda yang boleh dibolosi. Permintaan kepada Apple dan Cloudflare dihantar melalui sambungan yang disulitkan.",
+          "android": "Oleh sebab kami tidak mengendalikan pelayan dan tidak memegang data pengguna, tiada pangkalan data anda yang boleh dibolosi. Permintaan kepada Google dihantar melalui sambungan yang disulitkan."
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "Pilihan anda",
       "paragraphs": [
         "Anda boleh mematikan kebenaran dalam tetapan peranti anda, menukar lokasi yang disimpan dalam aplikasi, atau memadam aplikasi untuk mengalih keluar semua yang disimpannya. Oleh sebab kami tidak memegang sebarang data tentang anda, tiada apa-apa untuk diminta daripada kami atau dipadamkan."
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "Laman web ini",
+      "paragraphs": [
+        "Laman ini tidak mempunyai analitik, iklan atau kuki. Ia hanya mengingati bahasa yang anda pilih, dalam pelayar anda. Ia dihoskan di Cloudflare Workers, dan Cloudflare mungkin memproses maklumat teknikal seperti alamat IP anda untuk menyampaikannya. Lihat [kenyataan privasi Cloudflare](https://www.cloudflare.com/privacypolicy/)."
       ]
     },
     {

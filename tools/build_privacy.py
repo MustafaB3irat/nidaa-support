@@ -21,6 +21,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "privacy"
@@ -87,6 +88,18 @@ LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 
 BOLD = re.compile(r"\*\*(.+?)\*\*")
+ALLOWED_SCHEMES = {"https", "mailto"}
+
+
+def validate_url(url: str) -> None:
+    if any(ord(c) < 32 for c in url):
+        raise BuildError(f"disallowed link URL: {url!r}")
+    parsed = urlsplit(url)
+    if parsed.scheme:
+        if parsed.scheme.lower() not in ALLOWED_SCHEMES:
+            raise BuildError(f"disallowed link URL scheme: {url!r}")
+    elif parsed.netloc:
+        raise BuildError(f"protocol-relative link URL not allowed: {url!r}")
 
 
 def inline(text: str, rtl: bool) -> str:
@@ -95,6 +108,7 @@ def inline(text: str, rtl: bool) -> str:
     for m in LINK.finditer(text):
         out.append(esc(text[last:m.start()]))
         label, url = m.group(1), m.group(2)
+        validate_url(url)
         attrs = f' href="{esc(url)}"'
         if rtl and re.fullmatch(r"[\x00-\x7f]+", label) and ("@" in label or label.startswith("http")):
             attrs += ' dir="ltr"'

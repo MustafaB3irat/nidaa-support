@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "27 نومبر 2026",
-    "android": "27 نومبر 2026"
+    "ios": "2 دسمبر 2026",
+    "android": "2 دسمبر 2026"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "نداء آپ کا ذاتی ڈیٹا نہ جمع کرتا ہے، نہ محفوظ کرتا ہے اور نہ بیچتا ہے۔",
-            "نہ کوئی اکاؤنٹ ہے، نہ ہمارا کوئی سرور، اور نہ کوئی اشتہار، اینالیٹکس یا ٹریکنگ۔",
+            {
+              "ios": "نہ کوئی اکاؤنٹ ہے، نہ صارفین کا ڈیٹا محفوظ کرنے والا کوئی سرور، اور نہ کوئی اشتہار، اینالیٹکس یا ٹریکنگ۔",
+              "android": "نہ کوئی اکاؤنٹ ہے، نہ ہمارا کوئی سرور، اور نہ کوئی اشتہار، اینالیٹکس یا ٹریکنگ۔"
+            },
             "نماز کے اوقات اور قبلے کی سمت آپ کے آلے پر ہی حساب کی جاتی ہیں، اور آپ کی ترتیبات وہیں رہتی ہیں۔",
             {
-              "ios": "چند فیچرز Apple کی سروسز استعمال کرتے ہیں، جن کی تفصیل نیچے دی گئی ہے۔",
+              "ios": "چند فیچرز Apple اور Cloudflare کی سروسز استعمال کرتے ہیں، جن کی تفصیل نیچے دی گئی ہے۔",
               "android": "چند فیچرز Google کی سروسز استعمال کرتے ہیں، جن کی تفصیل نیچے دی گئی ہے۔"
             },
             "ہمیں صرف ایک ہی ڈیٹا ملتا ہے: وہ ای میل جو آپ خود ہمیں بھیجنا چاہیں۔"
@@ -92,7 +95,10 @@
             "آپ کا مقام یا وہ جگہیں جو آپ تلاش کرتے ہیں",
             "آپ کی نماز کی ترتیبات یا یہ کہ آپ ایپ کو کیسے استعمال کرتے ہیں",
             "کیمرے کی تصاویر، فوٹوز، رابطے یا مائیکروفون کی آواز",
-            "اشتہاری شناخت کنندگان، آلے کے شناخت کنندگان یا آپ کا IP ایڈریس"
+            {
+              "ios": "اشتہاری شناخت کنندگان، آلے کے شناخت کنندگان یا آپ کا IP ایڈریس (اذان کی آوازوں کی فائلیں فراہم کرنے کے لیے Cloudflare آپ کا IP ایڈریس دیکھتی ہے، جس کی تفصیل نیچے ہے، اور ہم کچھ بھی محفوظ نہیں کرتے)",
+              "android": "اشتہاری شناخت کنندگان، آلے کے شناخت کنندگان یا آپ کا IP ایڈریس"
+            }
           ]
         },
         "چونکہ ہمارے پاس کوئی ذاتی ڈیٹا ہوتا ہی نہیں، اس لیے ہم اسے کبھی نہ بیچتے ہیں اور نہ شیئر کرتے ہیں۔"
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "Apple کی سروسز",
+        "ios": "Apple اور Cloudflare کی سروسز",
         "android": "Google کی سروسز"
       },
       "paragraphs": [
         {
-          "ios": "چند فیچرز کو آن لائن سروس درکار ہوتی ہے۔ ان کے لیے نداء صرف وہی معلومات جو فیچر کو درکار ہوں، براہِ راست Apple کو بھیجتا ہے، جو انہیں [Apple کی رازداری کی پالیسی](https://www.apple.com/legal/privacy/) کے تحت نمٹاتی ہے۔ یہ معلومات کبھی ہمیں نہیں بھیجی جاتیں، اور نداء انہیں محفوظ نہیں کرتا۔",
+          "ios": "چند فیچرز کو آن لائن سروس درکار ہوتی ہے۔ نیچے دی گئی فہرست کے فیچرز کے لیے نداء صرف وہی معلومات جو فیچر کو درکار ہوں، براہِ راست Apple کو بھیجتا ہے، جو انہیں [Apple کی رازداری کی پالیسی](https://www.apple.com/legal/privacy/) کے تحت نمٹاتی ہے۔ یہ معلومات کبھی ہمیں نہیں بھیجی جاتیں، اور نداء انہیں محفوظ نہیں کرتا۔",
           "android": "چند فیچرز کو آن لائن سروس درکار ہوتی ہے۔ ان کے لیے نداء صرف وہی معلومات جو فیچر کو درکار ہوں، براہِ راست Google کو بھیجتا ہے، جو انہیں [Google کی رازداری کی پالیسی](https://policies.google.com/privacy) کے تحت نمٹاتی ہے۔ یہ معلومات کبھی ہمیں نہیں بھیجی جاتیں، اور نداء انہیں محفوظ نہیں کرتا۔"
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**اذان کی آوازیں**: جب آپ نداء کھولتے ہیں تو یہ اذان کی نئی آوازوں کے لیے Cloudflare (adhan.nidaaprayer.app) پر موجود ایک سٹیٹک کیٹلاگ چیک کرتا ہے اور آپ کی منتخب کردہ کوئی بھی آواز ڈاؤن لوڈ کرتا ہے۔ ان درخواستوں میں اکاؤنٹ یا آلے کا کوئی شناخت کنندہ شامل نہیں ہوتا۔ فائل فراہم کرنے کے لیے Cloudflare آپ کا IP ایڈریس دیکھتی ہے، جو [Cloudflare کا رازداری کا بیان](https://www.cloudflare.com/privacypolicy/) کے تحت ہے، اور ہم کچھ بھی محفوظ نہیں کرتے۔",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "ڈیٹا کتنی دیر رہتا ہے اور اس کی حفاظت",
       "paragraphs": [
         "نداء جو کچھ محفوظ کرتا ہے وہ آپ کے آلے پر ہی رہتا ہے، جب تک آپ اسے بدل نہ دیں یا ایپ حذف نہ کر دیں۔ ہم معاونت کی ای میلز صرف اتنی دیر رکھتے ہیں جتنی آپ کی مدد کے لیے ضروری ہو، یا جب تک آپ انہیں حذف کرنے کا نہ کہیں۔",
-        "چونکہ ہم کوئی سرور نہیں چلاتے اور صارفین کا کوئی ڈیٹا نہیں رکھتے، اس لیے آپ کا کوئی ڈیٹا بیس موجود ہی نہیں جو ہیک ہو سکے۔ Apple یا Google کو جانے والی درخواستیں انکرپٹڈ کنکشنز کے ذریعے جاتی ہیں۔"
+        {
+          "ios": "چونکہ ہم صارفین کا کوئی ڈیٹا نہیں رکھتے، اس لیے آپ کا کوئی ڈیٹا بیس موجود ہی نہیں جو ہیک ہو سکے۔ Apple اور Cloudflare کو جانے والی درخواستیں انکرپٹڈ کنکشنز کے ذریعے جاتی ہیں۔",
+          "android": "چونکہ ہم کوئی سرور نہیں چلاتے اور صارفین کا کوئی ڈیٹا نہیں رکھتے، اس لیے آپ کا کوئی ڈیٹا بیس موجود ہی نہیں جو ہیک ہو سکے۔ Google کو جانے والی درخواستیں انکرپٹڈ کنکشنز کے ذریعے جاتی ہیں۔"
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "آپ کے اختیارات",
       "paragraphs": [
         "آپ اپنے آلے کی ترتیبات میں اجازتیں بند کر سکتے ہیں، ایپ میں اپنا محفوظ مقام بدل سکتے ہیں، یا ایپ حذف کر کے اس کا محفوظ کیا ہوا سب کچھ ہٹا سکتے ہیں۔ چونکہ ہمارے پاس آپ کا کوئی ڈیٹا نہیں، اس لیے ہم سے مانگنے یا حذف کروانے کو کچھ بھی نہیں ہے۔"
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "یہ ویب سائٹ",
+      "paragraphs": [
+        "اس سائٹ پر کوئی اینالیٹکس، اشتہارات یا کوکیز نہیں ہیں۔ یہ صرف آپ کی منتخب کردہ زبان یاد رکھتی ہے، اور وہ بھی صرف آپ کے براؤزر میں۔ یہ Cloudflare Workers پر ہوسٹ کی گئی ہے، اور Cloudflare اسے پیش کرنے کے لیے تکنیکی معلومات، جیسے آپ کا IP ایڈریس، پروسیس کر سکتی ہے۔ دیکھیں [Cloudflare کا رازداری کا بیان](https://www.cloudflare.com/privacypolicy/)۔"
       ]
     },
     {

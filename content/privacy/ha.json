@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "27 Nuwamba, 2026",
-    "android": "27 Nuwamba, 2026"
+    "ios": "2 Disamba, 2026",
+    "android": "2 Disamba, 2026"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "Nidaa ba ta tattarawa, ba ta adanawa, kuma ba ta sayar da bayananku na sirri.",
-            "Babu asusu, babu sabar tamu, kuma babu talla, nazari (analytics) ko bin diddigi.",
+            {
+              "ios": "Babu asusu, babu sabar da ke adana bayanan masu amfani, kuma babu talla, nazari (analytics) ko bin diddigi.",
+              "android": "Babu asusu, babu sabar tamu, kuma babu talla, nazari (analytics) ko bin diddigi."
+            },
             "Ana lissafa lokutan salla da hanyar Alƙibla a cikin na'urarku, kuma saitunanku suna nan a ciki.",
             {
-              "ios": "Wasu fasaloli suna amfani da ayyukan Apple, kamar yadda aka bayyana a ƙasa.",
+              "ios": "Wasu fasaloli suna amfani da ayyukan Apple da Cloudflare, kamar yadda aka bayyana a ƙasa.",
               "android": "Wasu fasaloli suna amfani da ayyukan Google, kamar yadda aka bayyana a ƙasa."
             },
             "Bayanin da kawai muke taɓa karɓa shi ne imel ɗin da kuka zaɓi aiko mana."
@@ -92,7 +95,10 @@
             "wurinku ko wuraren da kuke nema",
             "saitunan sallarku ko yadda kuke amfani da manhajar",
             "hotunan kyamara, hotuna, lambobin sadarwa ko sautin makirufo",
-            "lambobin tantancewa na talla, lambobin tantance na'ura ko adireshin IP ɗinku"
+            {
+              "ios": "lambobin tantancewa na talla, lambobin tantance na'ura ko adireshin IP ɗinku (Cloudflare tana ganin adireshin IP ɗinku don isar da fayilolin muryoyin kiran salla, kamar yadda aka bayyana a ƙasa, kuma ba ma adana komai)",
+              "android": "lambobin tantancewa na talla, lambobin tantance na'ura ko adireshin IP ɗinku"
+            }
           ]
         },
         "Tun da ba mu riƙe wani bayanin sirri, ba ma taɓa sayar da shi ko raba shi."
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "Ayyukan Apple",
+        "ios": "Ayyukan Apple da Cloudflare",
         "android": "Ayyukan Google"
       },
       "paragraphs": [
         {
-          "ios": "Wasu fasaloli suna buƙatar sabis na intanet. Don waɗannan, Nidaa na aika abin da fasalin ke buƙata kawai, kai tsaye zuwa Apple, wadda ke sarrafa shi ƙarƙashin [Manufar Sirri ta Apple](https://www.apple.com/legal/privacy/). Ba a taɓa aiko mana da shi ba, kuma Nidaa ba ta adana shi.",
+          "ios": "Wasu fasaloli suna buƙatar sabis na intanet. Don fasalolin cikin jerin da ke ƙasa, Nidaa na aika abin da fasalin ke buƙata kawai, kai tsaye zuwa Apple, wadda ke sarrafa shi ƙarƙashin [Manufar Sirri ta Apple](https://www.apple.com/legal/privacy/). Ba a taɓa aiko mana da shi ba, kuma Nidaa ba ta adana shi.",
           "android": "Wasu fasaloli suna buƙatar sabis na intanet. Don waɗannan, Nidaa na aika abin da fasalin ke buƙata kawai, kai tsaye zuwa Google, wadda ke sarrafa shi ƙarƙashin [Manufar Sirri ta Google](https://policies.google.com/privacy). Ba a taɓa aiko mana da shi ba, kuma Nidaa ba ta adana shi."
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**Muryoyin kiran salla**: idan kun buɗe Nidaa, tana duba wani tsayayyen jerin fayiloli da ke kan Cloudflare (adhan.nidaaprayer.app) don sabbin muryoyin kiran salla, sannan ta sauke kowace murya da kuka zaɓa. Waɗannan buƙatun ba sa ɗauke da lambar asusu ko ta na'ura. Cloudflare tana ganin adireshin IP ɗinku don isar da fayil ɗin, ƙarƙashin [sanarwar sirri ta Cloudflare](https://www.cloudflare.com/privacypolicy/), kuma ba ma adana komai.",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "Ajiye bayanai da tsaro",
       "paragraphs": [
         "Duk abin da Nidaa ke adanawa yana nan a na'urarku har sai kun canza shi ko kun goge manhajar. Muna ajiye imel ɗin tallafi ne kawai har tsawon lokacin da ake buƙata don taimaka muku, ko har sai kun nemi mu goge su.",
-        "Tun da ba mu da sabar kuma ba mu riƙe bayanan masu amfani, babu wani rumbun bayananku da za a iya kutsawa cikinsa. Buƙatun da ake aikawa zuwa Apple ko Google suna tafiya ta haɗin da aka ɓoye (encrypted)."
+        {
+          "ios": "Tun da ba mu riƙe bayanan masu amfani, babu wani rumbun bayananku da za a iya kutsawa cikinsa. Buƙatun da ake aikawa zuwa Apple da Cloudflare suna tafiya ta haɗin da aka ɓoye (encrypted).",
+          "android": "Tun da ba mu da sabar kuma ba mu riƙe bayanan masu amfani, babu wani rumbun bayananku da za a iya kutsawa cikinsa. Buƙatun da ake aikawa zuwa Google suna tafiya ta haɗin da aka ɓoye (encrypted)."
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "Zaɓuɓɓukanku",
       "paragraphs": [
         "Kuna iya kashe izini a saitunan na'urarku, canza wurin da kuka adana a cikin manhajar, ko goge manhajar don cire duk abin da ta adana. Tun da ba mu riƙe wani bayani game da ku, babu abin da za ku nema daga gare mu ko ku sa mu goge."
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "Wannan shafin yanar gizo",
+      "paragraphs": [
+        "Wannan shafi ba shi da nazari (analytics), talla ko kukis. Yana tuna harshen da kuka zaɓa ne kawai, a cikin burauzarku. Yana kan Cloudflare Workers, kuma Cloudflare na iya sarrafa bayanan fasaha kamar adireshin IP ɗinku don isar da shi. Duba [sanarwar sirri ta Cloudflare](https://www.cloudflare.com/privacypolicy/)."
       ]
     },
     {

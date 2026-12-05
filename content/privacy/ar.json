@@ -3,7 +3,7 @@
     "about": "Translate every string value. Do not change keys, section ids, \"platforms\" lists, link URLs, the {placeholders} or the order of sections and paragraphs. Keep the [link text](url) markup: translate the link text, keep the url. Do not use em dashes or en dashes: use a comma, a period or a colon.",
     "keep_in_english": [
       "Nidaa (use the app's own name in your language if the app uses one, for example نداء in Arabic)",
-      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare",
+      "Apple, Siri, Google, Google Play, Google Play services, ARCore, Google Play Services for AR, Cloudflare, Cloudflare Workers, adhan.nidaaprayer.app",
       "nidaaprayer@gmail.com"
     ],
     "arcore_notice": "The paragraph with \"lang\": \"en\" in the section services is a notice Google requires word for word. Copy it unchanged, including \"lang\": \"en\". You may add one new paragraph right after it with its translation, as a plain string.",
@@ -49,8 +49,8 @@
     }
   },
   "effective_date": {
-    "ios": "٢٧ نوفمبر ٢٠٢٦",
-    "android": "٢٧ نوفمبر ٢٠٢٦"
+    "ios": "٢ ديسمبر ٢٠٢٦",
+    "android": "٢ ديسمبر ٢٠٢٦"
   },
   "sections": [
     {
@@ -61,10 +61,13 @@
         {
           "list": [
             "لا يجمع نداء بياناتك الشخصية ولا يخزّنها ولا يبيعها.",
-            "لا يوجد حساب، ولا خادم خاص بنا، ولا إعلانات أو تحليلات أو تتبّع.",
+            {
+              "ios": "لا يوجد حساب، ولا خادم يخزّن بيانات المستخدمين، ولا إعلانات أو تحليلات أو تتبّع.",
+              "android": "لا يوجد حساب، ولا خادم خاص بنا، ولا إعلانات أو تحليلات أو تتبّع."
+            },
             "تُحسب مواقيت الصلاة واتجاه القبلة على جهازك، وتبقى إعداداتك عليه.",
             {
-              "ios": "تستخدم بعض الميزات خدمات من Apple، وهي موضّحة أدناه.",
+              "ios": "تستخدم بعض الميزات خدمات من Apple وCloudflare، وهي موضّحة أدناه.",
               "android": "تستخدم بعض الميزات خدمات من Google، وهي موضّحة أدناه."
             },
             "البيانات الوحيدة التي قد نتلقّاها هي رسالة بريد إلكتروني تختار أن ترسلها إلينا."
@@ -92,7 +95,10 @@
             "موقعك أو الأماكن التي تبحث عنها",
             "إعدادات الصلاة لديك أو طريقة استخدامك للتطبيق",
             "صور الكاميرا أو الصور أو جهات الاتصال أو صوت الميكروفون",
-            "معرّفات الإعلانات أو معرّفات الجهاز أو عنوان IP الخاص بك"
+            {
+              "ios": "معرّفات الإعلانات أو معرّفات الجهاز أو عنوان IP الخاص بك (ترى Cloudflare عنوان IP الخاص بك لتقديم ملفات أصوات الأذان، كما هو موضّح أدناه، ولا نخزّن شيئًا)",
+              "android": "معرّفات الإعلانات أو معرّفات الجهاز أو عنوان IP الخاص بك"
+            }
           ]
         },
         "ولأننا لا نحتفظ بأي بيانات شخصية، فإننا لا نبيعها ولا نشاركها أبدًا."
@@ -131,12 +137,12 @@
       "id": "services",
       "platforms": ["ios", "android"],
       "heading": {
-        "ios": "خدمات من Apple",
+        "ios": "خدمات من Apple وCloudflare",
         "android": "خدمات من Google"
       },
       "paragraphs": [
         {
-          "ios": "تحتاج بعض الميزات إلى خدمة عبر الإنترنت. وفي هذه الحالات، يرسل نداء ما تحتاجه الميزة فقط مباشرةً إلى Apple، التي تتعامل معه وفق [سياسة خصوصية Apple](https://www.apple.com/legal/privacy/). لا يُرسَل إلينا أبدًا، ولا يخزّنه نداء.",
+          "ios": "تحتاج بعض الميزات إلى خدمة عبر الإنترنت. وللميزات الواردة في القائمة أدناه، يرسل نداء ما تحتاجه الميزة فقط مباشرةً إلى Apple، التي تتعامل معه وفق [سياسة خصوصية Apple](https://www.apple.com/legal/privacy/). لا يُرسَل إلينا أبدًا، ولا يخزّنه نداء.",
           "android": "تحتاج بعض الميزات إلى خدمة عبر الإنترنت. وفي هذه الحالات، يرسل نداء ما تحتاجه الميزة فقط مباشرةً إلى Google، التي تتعامل معه وفق [سياسة خصوصية Google](https://policies.google.com/privacy). لا يُرسَل إلينا أبدًا، ولا يخزّنه نداء."
         },
         {
@@ -163,6 +169,10 @@
           ]
         },
         {
+          "text": "**أصوات الأذان**: عند فتح نداء، يتحقّق من فهرس ثابت مستضاف على Cloudflare (adhan.nidaaprayer.app) للبحث عن أصوات أذان جديدة، وينزّل أي صوت تختاره. لا تحمل هذه الطلبات أي معرّف للحساب أو للجهاز. ترى Cloudflare عنوان IP الخاص بك لتقديم الملف، وفق [بيان الخصوصية لدى Cloudflare](https://www.cloudflare.com/privacypolicy/)، ولا نخزّن شيئًا.",
+          "platforms": ["ios"]
+        },
+        {
           "text": "This application runs on [Google Play Services for AR (ARCore)](https://play.google.com/store/apps/details?id=com.google.ar.core), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).",
           "lang": "en",
           "platforms": ["android"]
@@ -187,7 +197,10 @@
       "heading": "الاحتفاظ بالبيانات وأمنها",
       "paragraphs": [
         "كل ما يحفظه نداء يبقى على جهازك حتى تغيّره أو تحذف التطبيق. ونحتفظ برسائل الدعم فقط للمدة اللازمة لمساعدتك، أو حتى تطلب منا حذفها.",
-        "ولأننا لا نشغّل أي خادم ولا نحتفظ بأي بيانات للمستخدمين، فلا توجد قاعدة بيانات تخصّك يمكن اختراقها. وتمرّ الطلبات إلى Apple أو Google عبر اتصالات مشفّرة."
+        {
+          "ios": "ولأننا لا نحتفظ بأي بيانات للمستخدمين، فلا توجد قاعدة بيانات تخصّك يمكن اختراقها. وتمرّ الطلبات إلى Apple وCloudflare عبر اتصالات مشفّرة.",
+          "android": "ولأننا لا نشغّل أي خادم ولا نحتفظ بأي بيانات للمستخدمين، فلا توجد قاعدة بيانات تخصّك يمكن اختراقها. وتمرّ الطلبات إلى Google عبر اتصالات مشفّرة."
+        }
       ]
     },
     {
@@ -212,6 +225,14 @@
       "heading": "خياراتك",
       "paragraphs": [
         "يمكنك إيقاف الأذونات من إعدادات جهازك، أو تغيير موقعك المحفوظ في التطبيق، أو حذف التطبيق لإزالة كل ما خزّنه. ولأننا لا نحتفظ بأي بيانات عنك، فلا يوجد ما تطلبه منا أو ما نحذفه."
+      ]
+    },
+    {
+      "id": "website",
+      "platforms": ["ios", "android"],
+      "heading": "هذا الموقع",
+      "paragraphs": [
+        "لا يستخدم هذا الموقع أي تحليلات أو إعلانات أو ملفات تعريف الارتباط. ولا يتذكّر سوى اللغة التي تختارها، وذلك في متصفحك فقط. وهو مستضاف على Cloudflare Workers، وقد تعالج Cloudflare معلومات تقنية مثل عنوان IP الخاص بك لتقديمه. راجع [بيان الخصوصية لدى Cloudflare](https://www.cloudflare.com/privacypolicy/)."
       ]
     },
     {
